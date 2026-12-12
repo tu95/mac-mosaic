@@ -1,0 +1,16 @@
+.DS_Store
+bin/
+build/
+scratch/
+__pycache__/
+*.pyc
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.jpg
+*.jpeg
+*.png
+*.mp3
+tracks.json
+masks.json
